@@ -471,7 +471,7 @@
   },
   "modelling": {
     "title": "Muotokuvat",
-    "description": "Muotokuvat: gallerian sivusali. Neljä muotokuvaa. Diamondface on norsunluukehyksessä. (C) Riku Korpiaho.",
+    "description": "Muotokuvat: gallerian sivusali. Viisi muotokuvaa. Diamondface on norsunluukehyksessä. (C) Riku Korpiaho.",
     "returnTitle": "Muotokuvat",
     "copy": "(C) Riku Korpiaho",
     "glamour": {
@@ -505,6 +505,14 @@
       "line": "Kasvot ovat kirkkaat. Seinä ei ole.",
       "p1": "Poninhäntä laskee olalle. Kehys on torni ja lehvä.",
       "credit": "Muotokuva · norsunluu"
+    },
+    "starplait": {
+      "alt": "Starplait, muotokuva rokokoo-kultakehyksessä",
+      "kicker": "Rokokoo · kulta",
+      "title": "Starplait",
+      "line": "Letti pitää tähden. Hopea pitää loput.",
+      "p1": "Kaksi pientä palmikkoa ohimolla. Loppu tukka laskee. Katse ei selitä.",
+      "credit": "Muotokuva · rokokoo"
     }
   },
   "cartomancy": {
