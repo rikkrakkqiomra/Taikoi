@@ -20,6 +20,7 @@
     "physicalArts": "Physical Arts",
     "artificialArts": "Artificial Arts",
     "cartomancy": "Cartomancy",
+    "modelling": "Modelling",
     "musicalTheatre": "Musical Theatre",
     "mineralogy": "Mineralogy",
     "cart": "Cart",
@@ -466,6 +467,19 @@
     },
     "ridge": {
       "alt": "The same Damascus pendant, turned"
+    }
+  },
+  "modelling": {
+    "title": "Modelling",
+    "description": "Modelling: the gallery's portrait hall. The first hanging is a glamour portrait in a rococo gilt frame.",
+    "returnTitle": "Modelling",
+    "glamour": {
+      "alt": "Glamour, a portrait in a rococo gilt frame",
+      "kicker": "Rococo · gilt",
+      "title": "Glamour",
+      "line": "Silver holds the look. Gold holds the picture.",
+      "p1": "A black throat, a straight mouth, a curtain that is not a wall. The frame is a salon that agreed to stand alone.",
+      "credit": "Portrait · rococo"
     }
   },
   "cartomancy": {

@@ -114,6 +114,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taikoi.netlify.app/fi/cart.html"/>
   </url>
   <url>
+    <loc>https://taikoi.netlify.app/fi/modelling.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://taikoi.netlify.app/fi/modelling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taikoi.netlify.app/en/modelling.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taikoi.netlify.app/fi/modelling.html"/>
+  </url>
+  <url>
+    <loc>https://taikoi.netlify.app/en/modelling.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://taikoi.netlify.app/fi/modelling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taikoi.netlify.app/en/modelling.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taikoi.netlify.app/fi/modelling.html"/>
+  </url>
+  <url>
     <loc>https://taikoi.netlify.app/fi/physicalus.html</loc>
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="fi" href="https://taikoi.netlify.app/fi/physicalus.html"/>

@@ -2,6 +2,7 @@
     var GALLERY_REALMS = [
         { key: 'seal.physicalArts', label: 'Fyysiset taiteet', href: 'physicalus.html' },
         { key: 'seal.artificialArts', label: 'Keinotekoiset taiteet', href: 'gallery.html' },
+        { key: 'seal.modelling', label: 'Muotokuvat', href: 'modelling.html' },
         { key: 'seal.cartomancy', label: 'Kartomantia', href: 'cartomancy.html' },
         { key: 'seal.musicalTheatre', label: 'Musiikkiteatteri' },
         { key: 'seal.mineralogy', label: 'Mineralogia' },
@@ -45,7 +46,7 @@
     }
 
     var stem = pageStem();
-    var REALMS = (stem === 'gallery' || stem === 'physicalus' || stem === 'cartomancy' || stem === 'cart')
+    var REALMS = (stem === 'gallery' || stem === 'physicalus' || stem === 'modelling' || stem === 'cartomancy' || stem === 'cart')
         ? GALLERY_REALMS
         : (stem === 'diy_realities' || stem === 'gate_left' || stem === 'gate_right')
             ? LIBRARY_REALMS

@@ -20,6 +20,7 @@
     "physicalArts": "Fyysiset taiteet",
     "artificialArts": "Keinotekoiset taiteet",
     "cartomancy": "Kartomantia",
+    "modelling": "Muotokuvat",
     "musicalTheatre": "Musiikkiteatteri",
     "mineralogy": "Mineralogia",
     "cart": "Ostoskori",
@@ -466,6 +467,19 @@
     },
     "ridge": {
       "alt": "Sama damaskusriipus, käännettynä"
+    }
+  },
+  "modelling": {
+    "title": "Muotokuvat",
+    "description": "Muotokuvat: gallerian sivusali. Ensimmäinen on glamour rokokoo-kultakehyksessä.",
+    "returnTitle": "Muotokuvat",
+    "glamour": {
+      "alt": "Glamour, muotokuva rokokoo-kultakehyksessä",
+      "kicker": "Rokokoo · kulta",
+      "title": "Glamour",
+      "line": "Hopea pitää katseen. Kulta pitää kuvan.",
+      "p1": "Musta kaula, suora suu, verho joka ei ole seinä. Kehys on salonki, joka suostui seisomaan yksin.",
+      "credit": "Muotokuva · rokokoo"
     }
   },
   "cartomancy": {
