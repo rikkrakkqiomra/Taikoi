@@ -471,8 +471,9 @@
   },
   "modelling": {
     "title": "Muotokuvat",
-    "description": "Muotokuvat: gallerian sivusali. Ensimmäinen on glamour rokokoo-kultakehyksessä.",
+    "description": "Muotokuvat: gallerian sivusali. Kaksi muotokuvaa rokokoo-kultakehyksessä. (C) Riku Korpiaho.",
     "returnTitle": "Muotokuvat",
+    "copy": "(C) Riku Korpiaho",
     "glamour": {
       "alt": "Glamour, muotokuva rokokoo-kultakehyksessä",
       "kicker": "Rokokoo · kulta",
@@ -480,6 +481,14 @@
       "line": "Hopea pitää katseen. Kulta pitää kuvan.",
       "p1": "Musta kaula, suora suu, verho joka ei ole seinä. Kehys on salonki, joka suostui seisomaan yksin.",
       "credit": "Muotokuva · rokokoo"
+    },
+    "seisonta": {
+      "alt": "Seisonta, kokovartalomuotokuva rokokoo-kultakehyksessä",
+      "kicker": "Rokokoo · kulta",
+      "title": "Seisonta",
+      "line": "Lattia on harmaa. Verho ei ole.",
+      "p1": "Musta kantapäästä kaulaan. Kädet lepäävät. Jalat eivät pyydä anteeksi.",
+      "credit": "Kokovartalo · rokokoo"
     }
   },
   "cartomancy": {

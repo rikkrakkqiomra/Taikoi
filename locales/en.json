@@ -471,8 +471,9 @@
   },
   "modelling": {
     "title": "Modelling",
-    "description": "Modelling: the gallery's portrait hall. The first hanging is a glamour portrait in a rococo gilt frame.",
+    "description": "Modelling: the gallery's portrait hall. Two portraits in rococo gilt frames. (C) Riku Korpiaho.",
     "returnTitle": "Modelling",
+    "copy": "(C) Riku Korpiaho",
     "glamour": {
       "alt": "Glamour, a portrait in a rococo gilt frame",
       "kicker": "Rococo · gilt",
@@ -480,6 +481,14 @@
       "line": "Silver holds the look. Gold holds the picture.",
       "p1": "A black throat, a straight mouth, a curtain that is not a wall. The frame is a salon that agreed to stand alone.",
       "credit": "Portrait · rococo"
+    },
+    "seisonta": {
+      "alt": "Stance, a full-length portrait in a rococo gilt frame",
+      "kicker": "Rococo · gilt",
+      "title": "Stance",
+      "line": "The floor is grey. The curtain is not.",
+      "p1": "Black from heel to throat. The hands rest. The feet do not apologise.",
+      "credit": "Full length · rococo"
     }
   },
   "cartomancy": {

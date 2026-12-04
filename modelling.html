@@ -7,7 +7,7 @@
     <script src="/i18n.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="modelling.title">Muotokuvat</title>
-    <meta name="description" data-i18n-attr="content:modelling.description" content="Muotokuvat: gallerian sivusali. Ensimmäinen on glamour rokokoo-kultakehyksessä.">
+    <meta name="description" data-i18n-attr="content:modelling.description" content="Muotokuvat: gallerian sivusali. Kaksi muotokuvaa rokokoo-kultakehyksessä. (C) Riku Korpiaho.">
     <meta name="theme-color" content="#c6a15a">
     <link rel="canonical" href="https://taikoi.netlify.app/fi/modelling.html">
     <link rel="alternate" hreflang="fi" href="https://taikoi.netlify.app/fi/modelling.html">
@@ -16,12 +16,12 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Aivoinko">
     <meta property="og:title" data-i18n-attr="content:modelling.title" content="Muotokuvat">
-    <meta property="og:description" data-i18n-attr="content:modelling.description" content="Muotokuvat: gallerian sivusali. Ensimmäinen on glamour rokokoo-kultakehyksessä.">
+    <meta property="og:description" data-i18n-attr="content:modelling.description" content="Muotokuvat: gallerian sivusali. Kaksi muotokuvaa rokokoo-kultakehyksessä. (C) Riku Korpiaho.">
     <meta property="og:url" content="https://taikoi.netlify.app/fi/modelling.html">
     <meta property="og:image" content="https://github.com/rikkrakkqiomra/Taikoi/raw/main/AiiAold.8dde82cb.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" data-i18n-attr="content:modelling.title" content="Muotokuvat">
-    <meta name="twitter:description" data-i18n-attr="content:modelling.description" content="Muotokuvat: gallerian sivusali. Ensimmäinen on glamour rokokoo-kultakehyksessä.">
+    <meta name="twitter:description" data-i18n-attr="content:modelling.description" content="Muotokuvat: gallerian sivusali. Kaksi muotokuvaa rokokoo-kultakehyksessä. (C) Riku Korpiaho.">
     <meta name="twitter:image" content="https://github.com/rikkrakkqiomra/Taikoi/raw/main/AiiAold.8dde82cb.jpg">
     <link rel="apple-touch-icon" href="AiiAold.8dde82cb.jpg">
     <link rel="preconnect" href="https://unpkg.com" crossorigin>
@@ -110,6 +110,16 @@
 
         header img:hover {
             transform: scale(1.05);
+        }
+
+        .hall-copy {
+            margin: 10px 0 0;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: 0.62rem;
+            letter-spacing: 0.18em;
+            color: #c6a15a;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.95);
         }
 
         #warp-flash {
@@ -368,6 +378,7 @@
     <div id="hall">
         <header>
             <img src="AiiAold.8dde82cb.jpg" alt="Aivoinkon logo" data-i18n-attr="alt:common.logoAlt" width="120" height="120" fetchpriority="high" decoding="async">
+            <p class="hall-copy" data-i18n="modelling.copy">(C) Riku Korpiaho</p>
         </header>
         <section class="bay bay--left" data-work="glamour">
             <figure class="hanging">
@@ -379,6 +390,18 @@
                 <p class="line" data-i18n="modelling.glamour.line">Hopea pitää katseen. Kulta pitää kuvan.</p>
                 <p data-i18n="modelling.glamour.p1">Musta kaula, suora suu, verho joka ei ole seinä. Kehys on salonki, joka suostui seisomaan yksin.</p>
                 <p class="credit" data-i18n="modelling.glamour.credit">Muotokuva · rokokoo</p>
+            </article>
+        </section>
+        <section class="bay bay--right" data-work="seisonta">
+            <figure class="hanging">
+                <img src="art/modelling/02-seisonta-rococo.png" alt="Seisonta" data-i18n-attr="alt:modelling.seisonta.alt" width="1257" height="1676" loading="lazy" decoding="async">
+            </figure>
+            <article class="slip" id="seisonta">
+                <p class="kicker" data-i18n="modelling.seisonta.kicker">Rokokoo · kulta</p>
+                <h2 data-i18n="modelling.seisonta.title">Seisonta</h2>
+                <p class="line" data-i18n="modelling.seisonta.line">Lattia on harmaa. Verho ei ole.</p>
+                <p data-i18n="modelling.seisonta.p1">Musta kantapäästä kaulaan. Kädet lepäävät. Jalat eivät pyydä anteeksi.</p>
+                <p class="credit" data-i18n="modelling.seisonta.credit">Kokovartalo · rokokoo</p>
             </article>
         </section>
         <footer class="hall-closer" id="realm-title">
