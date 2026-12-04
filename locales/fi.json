@@ -471,7 +471,7 @@
   },
   "modelling": {
     "title": "Muotokuvat",
-    "description": "Muotokuvat: gallerian sivusali. Kolme muotokuvaa rokokoo-kultakehyksessä. (C) Riku Korpiaho.",
+    "description": "Muotokuvat: gallerian sivusali. Neljä muotokuvaa. Diamondface on norsunluukehyksessä. (C) Riku Korpiaho.",
     "returnTitle": "Muotokuvat",
     "copy": "(C) Riku Korpiaho",
     "glamour": {
@@ -497,6 +497,14 @@
       "line": "Silmät kiinni. Hymy ei.",
       "p1": "Hopeaverho, musta kaula, suu joka suostui pieneen.",
       "credit": "Muotokuva · rokokoo"
+    },
+    "diamondface": {
+      "alt": "Diamondface, muotokuva norsunluukehyksessä",
+      "kicker": "Haltia · norsunluu",
+      "title": "Diamondface",
+      "line": "Kasvot ovat kirkkaat. Seinä ei ole.",
+      "p1": "Poninhäntä laskee olalle. Kehys on torni ja lehvä.",
+      "credit": "Muotokuva · norsunluu"
     }
   },
   "cartomancy": {
