@@ -471,7 +471,7 @@
   },
   "modelling": {
     "title": "Modelling",
-    "description": "Modelling: the gallery's portrait hall. Seven portraits. Diamondface is in an ivory frame. (C) Riku Korpiaho.",
+    "description": "Modelling: the gallery's portrait hall. Eight portraits. Malli and Diamondface are in ivory frames. (C) Riku Korpiaho.",
     "returnTitle": "Modelling",
     "copy": "(C) Riku Korpiaho",
     "glamour": {
@@ -529,6 +529,14 @@
       "line": "The tail falls. The wall is empty.",
       "p1": "The look goes past. A black throat holds the name.",
       "credit": "Portrait · rococo"
+    },
+    "malli": {
+      "alt": "Malli, a portrait in an ivory palace frame",
+      "kicker": "Palace · ivory",
+      "title": "Malli",
+      "line": "The shadow is on the wall. The name is already the work.",
+      "p1": "Two pins at the temple. The shoulder turns. The frame is the grandest the hall would give.",
+      "credit": "Portrait · ivory"
     }
   },
   "cartomancy": {

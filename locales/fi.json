@@ -471,7 +471,7 @@
   },
   "modelling": {
     "title": "Muotokuvat",
-    "description": "Muotokuvat: gallerian sivusali. Seitsemän muotokuvaa. Diamondface on norsunluukehyksessä. (C) Riku Korpiaho.",
+    "description": "Muotokuvat: gallerian sivusali. Kahdeksan muotokuvaa. Malli ja Diamondface ovat norsunluukehyksessä. (C) Riku Korpiaho.",
     "returnTitle": "Muotokuvat",
     "copy": "(C) Riku Korpiaho",
     "glamour": {
@@ -529,6 +529,14 @@
       "line": "Poninhäntä laskee. Seinä on tyhjä.",
       "p1": "Katse menee ohi. Musta kaula pitää nimen.",
       "credit": "Muotokuva · rokokoo"
+    },
+    "malli": {
+      "alt": "Malli, muotokuva norsunluukehyksessä",
+      "kicker": "Palatsi · norsunluu",
+      "title": "Malli",
+      "line": "Varjo on seinällä. Nimi on jo ammatti.",
+      "p1": "Kaksi pinniä ohimolla. Hartia kääntyy. Kehys on suurin, jonka sali suostui antamaan.",
+      "credit": "Muotokuva · norsunluu"
     }
   },
   "cartomancy": {
