@@ -17,7 +17,7 @@ A public artistic site. The home page is an interactive 3D solar system. Service
 | `gallery.html` | Eighteen framed hangings on a black starfield. |
 | `cart.html` | Order scroll. The cart lines and the delivery form. Return goes to the gallery. |
 | `physicalus.html` | Side hall of the gallery. Workshop photographs. |
-| `modelling.html` | Side hall of the gallery. Five portraits. Four in rococo gilt; Diamondface in an ivory elven frame. (C) Riku Korpiaho sits under the seal. |
+| `modelling.html` | Side hall of the gallery. Six portraits. Five in rococo gilt; Diamondface in an ivory elven frame. (C) Riku Korpiaho sits under the seal. |
 | `cartomancy.html` | Cartomancy. The suit of Beliefs: thirteen cards, from Imagination to Freedom. |
 | `bio.html` | Multimieli. Finnish copy, portraits, and outbound work links. |
 | `cv.html` | CV. Finnish and English vita. Return goes to Bio. |

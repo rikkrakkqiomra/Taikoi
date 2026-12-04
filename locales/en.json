@@ -471,7 +471,7 @@
   },
   "modelling": {
     "title": "Modelling",
-    "description": "Modelling: the gallery's portrait hall. Five portraits. Diamondface is in an ivory frame. (C) Riku Korpiaho.",
+    "description": "Modelling: the gallery's portrait hall. Six portraits. Diamondface is in an ivory frame. (C) Riku Korpiaho.",
     "returnTitle": "Modelling",
     "copy": "(C) Riku Korpiaho",
     "glamour": {
@@ -513,6 +513,14 @@
       "line": "The braid holds a star. Silver holds the rest.",
       "p1": "Two small plaits at the temple. The rest of the hair falls. The look does not explain itself.",
       "credit": "Portrait · rococo"
+    },
+    "redstep": {
+      "alt": "Redstep, a full-length portrait in a rococo gilt frame",
+      "kicker": "Rococo · gilt",
+      "title": "Redstep",
+      "line": "The floor is red. The curtain is not.",
+      "p1": "One hand at the throat, the other at the pocket. Black from heel to throat. The step does not ask leave.",
+      "credit": "Full length · rococo"
     }
   },
   "cartomancy": {
