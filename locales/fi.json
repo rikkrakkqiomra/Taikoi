@@ -474,10 +474,10 @@
     "description": "Muotokuvat: gallerian sivusali. Kahdeksan muotokuvaa. Malli ja Diamondface ovat norsunluukehyksessä. (C) Riku Korpiaho.",
     "returnTitle": "Muotokuvat",
     "copy": "(C) Riku Korpiaho",
-    "glamour": {
-      "alt": "Glamour, muotokuva rokokoo-kultakehyksessä",
+    "silvermoon": {
+      "alt": "Silvermoon, muotokuva rokokoo-kultakehyksessä",
       "kicker": "Rokokoo · kulta",
-      "title": "Glamour",
+      "title": "Silvermoon",
       "line": "Hopea pitää katseen. Kulta pitää kuvan.",
       "p1": "Musta kaula, suora suu, verho joka ei ole seinä. Kehys on salonki, joka suostui seisomaan yksin.",
       "credit": "Muotokuva · rokokoo"

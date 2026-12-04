@@ -474,10 +474,10 @@
     "description": "Modelling: the gallery's portrait hall. Eight portraits. Malli and Diamondface are in ivory frames. (C) Riku Korpiaho.",
     "returnTitle": "Modelling",
     "copy": "(C) Riku Korpiaho",
-    "glamour": {
-      "alt": "Glamour, a portrait in a rococo gilt frame",
+    "silvermoon": {
+      "alt": "Silvermoon, a portrait in a rococo gilt frame",
       "kicker": "Rococo · gilt",
-      "title": "Glamour",
+      "title": "Silvermoon",
       "line": "Silver holds the look. Gold holds the picture.",
       "p1": "A black throat, a straight mouth, a curtain that is not a wall. The frame is a salon that agreed to stand alone.",
       "credit": "Portrait · rococo"
