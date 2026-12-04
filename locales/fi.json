@@ -471,7 +471,7 @@
   },
   "modelling": {
     "title": "Muotokuvat",
-    "description": "Muotokuvat: gallerian sivusali. Kaksi muotokuvaa rokokoo-kultakehyksessä. (C) Riku Korpiaho.",
+    "description": "Muotokuvat: gallerian sivusali. Kolme muotokuvaa rokokoo-kultakehyksessä. (C) Riku Korpiaho.",
     "returnTitle": "Muotokuvat",
     "copy": "(C) Riku Korpiaho",
     "glamour": {
@@ -489,6 +489,14 @@
       "line": "Lattia on harmaa. Verho ei ole.",
       "p1": "Musta kantapäästä kaulaan. Kädet lepäävät. Jalat eivät pyydä anteeksi.",
       "credit": "Kokovartalo · rokokoo"
+    },
+    "seina": {
+      "alt": "Seinä, muotokuva rokokoo-kultakehyksessä",
+      "kicker": "Rokokoo · kulta",
+      "title": "Seinä",
+      "line": "Valkoinen ei ole verho.",
+      "p1": "Poninhäntä laskee olalle. Katse menee ohi.",
+      "credit": "Muotokuva · rokokoo"
     }
   },
   "cartomancy": {

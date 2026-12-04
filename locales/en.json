@@ -471,7 +471,7 @@
   },
   "modelling": {
     "title": "Modelling",
-    "description": "Modelling: the gallery's portrait hall. Two portraits in rococo gilt frames. (C) Riku Korpiaho.",
+    "description": "Modelling: the gallery's portrait hall. Three portraits in rococo gilt frames. (C) Riku Korpiaho.",
     "returnTitle": "Modelling",
     "copy": "(C) Riku Korpiaho",
     "glamour": {
@@ -489,6 +489,14 @@
       "line": "The floor is grey. The curtain is not.",
       "p1": "Black from heel to throat. The hands rest. The feet do not apologise.",
       "credit": "Full length · rococo"
+    },
+    "seina": {
+      "alt": "Wall, a portrait in a rococo gilt frame",
+      "kicker": "Rococo · gilt",
+      "title": "Wall",
+      "line": "White is not a curtain.",
+      "p1": "The tail falls to the shoulder. The look goes past.",
+      "credit": "Portrait · rococo"
     }
   },
   "cartomancy": {
