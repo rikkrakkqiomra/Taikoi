@@ -471,7 +471,7 @@
   },
   "modelling": {
     "title": "Muotokuvat",
-    "description": "Muotokuvat: gallerian sivusali. Kuusi muotokuvaa. Diamondface on norsunluukehyksessä. (C) Riku Korpiaho.",
+    "description": "Muotokuvat: gallerian sivusali. Seitsemän muotokuvaa. Diamondface on norsunluukehyksessä. (C) Riku Korpiaho.",
     "returnTitle": "Muotokuvat",
     "copy": "(C) Riku Korpiaho",
     "glamour": {
@@ -521,6 +521,14 @@
       "line": "Lattia on punainen. Verho ei ole.",
       "p1": "Käsi kaulalla, toinen taskun suulla. Musta kantapäästä kaulaan. Askel ei pyydä lupaa.",
       "credit": "Kokovartalo · rokokoo"
+    },
+    "neiti": {
+      "alt": "Neiti, muotokuva rokokoo-kultakehyksessä",
+      "kicker": "Rokokoo · kulta",
+      "title": "Neiti",
+      "line": "Poninhäntä laskee. Seinä on tyhjä.",
+      "p1": "Katse menee ohi. Musta kaula pitää nimen.",
+      "credit": "Muotokuva · rokokoo"
     }
   },
   "cartomancy": {
