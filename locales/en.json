@@ -72,11 +72,11 @@
     "hint": "Drag to Rotate • Scroll to Zoom",
     "hintShort": "Drag · Scroll",
     "node": "Node: Northern Europe, Sub-Tampere, RÄMSÖÖ",
-    "codexLabel": "Codex Operum — a closed orbit, three sealed scrolls",
+    "codexLabel": "Codex Operum — a closed orbit, four sealed scrolls",
     "fragmentLabel": "Fragmenta Apocrypha — an open orbit, six unfinished folios",
     "codexKicker": "Closed orbit",
     "codexName": "Codex Operum",
-    "codexLine": "Three sealed scrolls behind the weight.",
+    "codexLine": "Four sealed scrolls behind the weight.",
     "fragmentKicker": "Open orbit",
     "fragmentName": "Fragmenta Apocrypha",
     "fragmentLine": "Six folios, and a seventh silence."
@@ -1375,7 +1375,8 @@
     "chip": {
       "year": "2024",
       "name": "Neurovascular Networks on Chip",
-      "kicker": "Bachelor's thesis · Tampere University · 37 pp.",
+      "kind": "University, bachelor's thesis, Tampere University",
+      "kicker": "University, bachelor's thesis, Tampere University · 37 pp.",
       "title": "Optimizing Perfusion Conditions for 3D Neurovascular Networks on Chip",
       "abstract": "A rocking platform was asked to give three-dimensional neurovascular cultures a living, bidirectional flow. Chips that shared one hydrogel, one medium, and one geometry — neurons alone, vessels of marrow stroma with endothelium, and the three together — did not outgrow their hydrostatic twins. Perfusion still matters. This particular motion did not.",
       "open": "Open 2024 thesis, Neurovascular Networks on Chip"
@@ -1383,23 +1384,34 @@
     "vat": {
       "year": "2024",
       "name": "Brain in a Vat",
-      "kicker": "Presentation · Tampere University · 8 pp.",
+      "kind": "University, presentation, Tampere University",
+      "kicker": "University, presentation, Tampere University · 8 pp.",
       "title": "The possible flow of consciousness in human brain cell cultures must be studied",
       "abstract": "Human neuron cultures are used as platforms for drugs and hypoxia, and proposed as computers. Kagan's MEA culture learned a game faster than artificial intelligence. The subjective world — fear, boredom, the degree of consciousness — has not been measured. If a culture is conscious, the experiment is a human experiment.",
       "open": "Open the 2024 presentation, Brain in a Vat"
     },
+    "root": {
+      "name": "The Root of Beliefs",
+      "kind": "Festival Lecture, Kosmos Festival",
+      "kicker": "Festival Lecture, Kosmos Festival · 78 pp.",
+      "title": "The Root of Beliefs",
+      "abstract": "An experimental lecture built on a card system. Psychophilosophy, artificial intelligence, and neuroscience run through predictive coding, and through Nietzsche, Voltaire, and Ellis. A belief is justified if it works.",
+      "open": "Open the 2025 festival lecture, The Root of Beliefs, Kosmos Festival"
+    },
     "control": {
       "year": "2026",
       "title": "From Hallucinations to Control",
-      "kicker": "Master's thesis · Tampere University · 91 pp.",
+      "kind": "University, master's thesis, Tampere University",
+      "kicker": "University, master's thesis, Tampere University · 91 pp.",
       "abstract": "A local RAG and NLI compound reads versions of ISO standards without the cloud. Mere vector similarity goes blind to nearly identical normative text; directed logical inference sees where a requirement shrinks. Healthcare data stays on the machine.",
       "open": "Open 2026 thesis, Hallusinaatioista hallintaan"
     },
     "math": {
       "year": "Mathematics",
       "name": "Multimieli",
+      "kind": "Lecture series",
       "open": "Open the mathematics scroll, Multimieli",
-      "kicker": "Mathematics Multimieli",
+      "kicker": "Lecture series",
       "l1": "Part 1",
       "n1": "(The universe's source code)",
       "a1": "Open lecture: Part 1, The universe's source code",
@@ -1416,7 +1428,7 @@
     "read": "Read",
     "download": "Download full",
     "close": "Close",
-    "description": "Left Aperture: three sealed scrolls and the mathematics scroll series."
+    "description": "Left Aperture: four sealed scrolls and the mathematics scroll series."
   },
   "gateRight": {
     "title": "Fragmenta Apocrypha",
