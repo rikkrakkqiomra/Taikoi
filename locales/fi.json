@@ -72,11 +72,11 @@
     "hint": "Vedä kiertääksesi · Vieritä lähentääksesi",
     "hintShort": "Vedä · Vieritä",
     "node": "Solmu: Pohjois-Eurooppa, Tampereen seutu, RÄMSÖÖ",
-    "codexLabel": "Codex Operum — suljettu rata, neljä sinetöityä kääröä",
+    "codexLabel": "Codex Operum — suljettu rata, viisi sinetöityä kääröä",
     "fragmentLabel": "Fragmenta Apocrypha — avoin rata, kuusi keskeneräistä foliota",
     "codexKicker": "Suljettu rata",
     "codexName": "Codex Operum",
-    "codexLine": "Neljä sinetöityä kääröä painon takana.",
+    "codexLine": "Viisi sinetöityä kääröä painon takana.",
     "fragmentKicker": "Avoin rata",
     "fragmentName": "Fragmenta Apocrypha",
     "fragmentLine": "Kuusi foliota, ja seitsemäs hiljaisuus."
@@ -1415,6 +1415,16 @@
       "abstract": "Keinualustaa pyydettiin antamaan kolmiulotteisille neurovaskulaarisille viljelmille elävä, kaksisuuntainen virtaus. Sirut, joilla oli yksi hydrogeeli, yksi elatusaine ja yksi geometria — pelkät neuronit, luuytimen strooman ja endoteelin suonet, ja nämä kolme yhdessä — eivät kasvaneet hydrostaattisia kaksosiaan suuremmiksi. Perfuusiolla on yhä merkitystä. Tällä nimenomaisella liikkeellä ei.",
       "open": "Avaa vuoden 2024 opinnäyte, Neurovaskulaariset verkot sirulla"
     },
+    "ellis": {
+      "year": "2015",
+      "name": "Ellis ja psykologian ydinskeema",
+      "kind": "Yliopisto, kurssityö, Helsingin yliopisto",
+      "cat": "Filosofia / Psykologia / Psykiatria",
+      "kicker": "2015 · Yliopisto, kurssityö, Helsingin yliopisto · 5 s.",
+      "title": "Ellis ja psykologian ydinskeema",
+      "abstract": "Persoonallisuuspsykologian kurssityö lukee Ellisin REBT-teorian uskomusten psykologiana. Ihminen ei suutu tapahtumasta vaan uskomuksestaan. Minämalli pysyy avoimena, kunnes uskomus sulkee sen. Vastuu mallista on henkilöllä itsellään.",
+      "open": "Avaa vuoden 2015 kurssityö, Ellis ja psykologian ydinskeema"
+    },
     "vat": {
       "year": "2024",
       "name": "Aivot ammeessa",
@@ -1466,7 +1476,7 @@
     "read": "Lue",
     "download": "Lataa kokonaan",
     "close": "Sulje",
-    "description": "Vasen krypta: neljä sinetöityä kääröä ja matematiikan käärösarja."
+    "description": "Vasen krypta: viisi sinetöityä kääröä ja matematiikan käärösarja."
   },
   "gateRight": {
     "title": "Fragmenta Apocrypha",

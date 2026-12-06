@@ -72,11 +72,11 @@
     "hint": "Drag to Rotate • Scroll to Zoom",
     "hintShort": "Drag · Scroll",
     "node": "Node: Northern Europe, Sub-Tampere, RÄMSÖÖ",
-    "codexLabel": "Codex Operum — a closed orbit, four sealed scrolls",
+    "codexLabel": "Codex Operum — a closed orbit, five sealed scrolls",
     "fragmentLabel": "Fragmenta Apocrypha — an open orbit, six unfinished folios",
     "codexKicker": "Closed orbit",
     "codexName": "Codex Operum",
-    "codexLine": "Four sealed scrolls behind the weight.",
+    "codexLine": "Five sealed scrolls behind the weight.",
     "fragmentKicker": "Open orbit",
     "fragmentName": "Fragmenta Apocrypha",
     "fragmentLine": "Six folios, and a seventh silence."
@@ -1415,6 +1415,16 @@
       "abstract": "A rocking platform was asked to give three-dimensional neurovascular cultures a living, bidirectional flow. Chips that shared one hydrogel, one medium, and one geometry — neurons alone, vessels of marrow stroma with endothelium, and the three together — did not outgrow their hydrostatic twins. Perfusion still matters. This particular motion did not.",
       "open": "Open 2024 thesis, Neurovascular Networks on Chip"
     },
+    "ellis": {
+      "year": "2015",
+      "name": "Ellis and the Core Schema of Psychology",
+      "kind": "University, course paper, University of Helsinki",
+      "cat": "Philosophy / Psychology / Psychiatry",
+      "kicker": "2015 · University, course paper, University of Helsinki · 5 pp.",
+      "title": "Ellis and the Core Schema of Psychology",
+      "abstract": "A personality-psychology course paper reads Ellis's REBT as a psychology of belief. A person is not angered by the event but by the belief. The self-model stays open until a belief closes it. The person is responsible for the model.",
+      "open": "Open the 2015 course paper, Ellis and the Core Schema of Psychology"
+    },
     "vat": {
       "year": "2024",
       "name": "Brain in a Vat",
@@ -1466,7 +1476,7 @@
     "read": "Read",
     "download": "Download full",
     "close": "Close",
-    "description": "Left Aperture: four sealed scrolls and the mathematics scroll series."
+    "description": "Left Aperture: five sealed scrolls and the mathematics scroll series."
   },
   "gateRight": {
     "title": "Fragmenta Apocrypha",
