@@ -1376,7 +1376,8 @@
       "year": "2024",
       "name": "Neurovascular Networks on Chip",
       "kind": "University, bachelor's thesis, Tampere University",
-      "kicker": "University, bachelor's thesis, Tampere University · 37 pp.",
+      "cat": "Natural Science",
+      "kicker": "2024 · University, bachelor's thesis, Tampere University · 37 pp.",
       "title": "Optimizing Perfusion Conditions for 3D Neurovascular Networks on Chip",
       "abstract": "A rocking platform was asked to give three-dimensional neurovascular cultures a living, bidirectional flow. Chips that shared one hydrogel, one medium, and one geometry — neurons alone, vessels of marrow stroma with endothelium, and the three together — did not outgrow their hydrostatic twins. Perfusion still matters. This particular motion did not.",
       "open": "Open 2024 thesis, Neurovascular Networks on Chip"
@@ -1385,15 +1386,18 @@
       "year": "2024",
       "name": "Brain in a Vat",
       "kind": "University, presentation, Tampere University",
-      "kicker": "University, presentation, Tampere University · 8 pp.",
+      "cat": "Ontology / Natural Science / Personal Psychology",
+      "kicker": "2024 · University, presentation, Tampere University · 8 pp.",
       "title": "The possible flow of consciousness in human brain cell cultures must be studied",
       "abstract": "Human neuron cultures are used as platforms for drugs and hypoxia, and proposed as computers. Kagan's MEA culture learned a game faster than artificial intelligence. The subjective world — fear, boredom, the degree of consciousness — has not been measured. If a culture is conscious, the experiment is a human experiment.",
       "open": "Open the 2024 presentation, Brain in a Vat"
     },
     "root": {
       "name": "The Root of Beliefs",
+      "year": "2025",
       "kind": "Festival Lecture, Kosmos Festival",
-      "kicker": "Festival Lecture, Kosmos Festival · 78 pp.",
+      "cat": "Ontology / Personal Psychology / Computation",
+      "kicker": "2025 · Festival Lecture, Kosmos Festival · 78 pp.",
       "title": "The Root of Beliefs",
       "abstract": "An experimental lecture built on a card system. Psychophilosophy, artificial intelligence, and neuroscience run through predictive coding, and through Nietzsche, Voltaire, and Ellis. A belief is justified if it works.",
       "open": "Open the 2025 festival lecture, The Root of Beliefs, Kosmos Festival"
@@ -1402,14 +1406,15 @@
       "year": "2026",
       "title": "From Hallucinations to Control",
       "kind": "University, master's thesis, Tampere University",
-      "kicker": "University, master's thesis, Tampere University · 91 pp.",
+      "cat": "Computation",
+      "kicker": "2026 · University, master's thesis, Tampere University · 91 pp.",
       "abstract": "A local RAG and NLI compound reads versions of ISO standards without the cloud. Mere vector similarity goes blind to nearly identical normative text; directed logical inference sees where a requirement shrinks. Healthcare data stays on the machine.",
       "open": "Open 2026 thesis, Hallusinaatioista hallintaan"
     },
     "math": {
-      "year": "Mathematics",
       "name": "Multimieli",
       "kind": "Lecture series",
+      "cat": "Mathematics",
       "open": "Open the mathematics scroll, Multimieli",
       "kicker": "Lecture series",
       "l1": "Part 1",

@@ -1376,7 +1376,8 @@
       "year": "2024",
       "name": "Neurovaskulaariset verkot sirulla",
       "kind": "Yliopisto, kandidaatintyö, Tampereen yliopisto",
-      "kicker": "Yliopisto, kandidaatintyö, Tampereen yliopisto · 37 s.",
+      "cat": "Luonnontiede",
+      "kicker": "2024 · Yliopisto, kandidaatintyö, Tampereen yliopisto · 37 s.",
       "title": "Perfuusio-olosuhteiden optimointi kolmiulotteisille neurovaskulaarisille verkoille sirulla",
       "abstract": "Keinualustaa pyydettiin antamaan kolmiulotteisille neurovaskulaarisille viljelmille elävä, kaksisuuntainen virtaus. Sirut, joilla oli yksi hydrogeeli, yksi elatusaine ja yksi geometria — pelkät neuronit, luuytimen strooman ja endoteelin suonet, ja nämä kolme yhdessä — eivät kasvaneet hydrostaattisia kaksosiaan suuremmiksi. Perfuusiolla on yhä merkitystä. Tällä nimenomaisella liikkeellä ei.",
       "open": "Avaa vuoden 2024 opinnäyte, Neurovaskulaariset verkot sirulla"
@@ -1385,15 +1386,18 @@
       "year": "2024",
       "name": "Aivot ammeessa",
       "kind": "Yliopisto, esitys, Tampereen yliopisto",
-      "kicker": "Yliopisto, esitys, Tampereen yliopisto · 8 s.",
+      "cat": "Ontologia / Luonnontiede / Henkilöpsykologia",
+      "kicker": "2024 · Yliopisto, esitys, Tampereen yliopisto · 8 s.",
       "title": "Ihmisaivojen soluviljelmien mahdollinen tietoisuus on tutkittava",
       "abstract": "Ihmisperäisiä hermosoluviljelmiä käytetään lääkkeiden ja hypoksian alustoina ja ehdotetaan myös tietokoneiksi. Kaganin MEA-viljelmä oppi pelin nopeammin kuin tekoäly. Subjektiivista maailmaa — pelkoa, tylsyyttä, tietoisuuden astetta — ei ole mitattu. Jos viljelmä on tietoinen, koe on ihmiskoe.",
       "open": "Avaa vuoden 2024 esitys, Aivot ammeessa"
     },
     "root": {
       "name": "Uskomusten juuri",
+      "year": "2025",
       "kind": "Festivaaliluento, Kosmos Festival",
-      "kicker": "Festivaaliluento, Kosmos Festival · 78 s.",
+      "cat": "Ontologia / Henkilöpsykologia / Tietojenkäsittely",
+      "kicker": "2025 · Festivaaliluento, Kosmos Festival · 78 s.",
       "title": "Uskomusten juuri",
       "abstract": "Kokeellinen luento korttijärjestelmästä. Psykofilosofia, tekoäly ja neurotiede kulkevat predictive codingin, Nietzschen, Voltairen ja Ellisin kautta. Uskomus on oikeutettu, jos se toimii.",
       "open": "Avaa vuoden 2025 festivaaliluento, Uskomusten juuri, Kosmos Festival"
@@ -1402,14 +1406,15 @@
       "year": "2026",
       "title": "Hallusinaatioista hallintaan",
       "kind": "Yliopisto, diplomityö, Tampereen yliopisto",
-      "kicker": "Yliopisto, diplomityö, Tampereen yliopisto · 91 s.",
+      "cat": "Tietojenkäsittely",
+      "kicker": "2026 · Yliopisto, diplomityö, Tampereen yliopisto · 91 s.",
       "abstract": "Paikallinen RAG- ja NLI-yhdistelmä lukee ISO-standardien versioita ilman pilveä. Pelkkä vektorisimilaarisuus sokeutuu lähes samalle normitekstille; suunnattu looginen päättely näkee, missä vaatimus kutistuu. Terveydenhuollon data jää koneelle.",
       "open": "Avaa vuoden 2026 opinnäyte, Hallusinaatioista hallintaan"
     },
     "math": {
-      "year": "Matematiikka",
       "name": "Multimieli",
       "kind": "Luentosarja",
+      "cat": "Matematiikka",
       "open": "Avaa matematiikan käärö, Multimieli",
       "kicker": "Luentosarja",
       "l1": "Osa 1",
