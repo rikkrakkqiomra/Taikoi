@@ -121,6 +121,59 @@
             color: #f3f1eb;
         }
 
+        .magi {
+            margin: 1.7rem auto 0;
+            max-width: 36rem;
+        }
+
+        .magi-nation {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: clamp(0.66rem, 1.65vw, 0.82rem);
+            letter-spacing: 0.42em;
+            text-indent: 0.42em;
+            line-height: 1.45;
+            color: #f3f1eb;
+        }
+
+        .magi-nation .bang {
+            letter-spacing: 0;
+            margin-right: 0.65em;
+            color: #d7c6ff;
+        }
+
+        @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+            .magi-nation .bang {
+                background: linear-gradient(115deg, #d7c6ff 0%, #8fd9d4 46%, #e7b07a 100%);
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+            }
+        }
+
+        .magi-unity {
+            margin-top: 0.42rem;
+            font-style: italic;
+            font-weight: 500;
+            font-size: clamp(1.18rem, 2.7vw, 1.48rem);
+            letter-spacing: 0.03em;
+            color: #b7b2a8;
+        }
+
+        .alien-script {
+            display: block;
+            width: min(32rem, 88%);
+            height: auto;
+            margin: 0.85rem auto 0;
+        }
+
+        .magi-rule {
+            width: 6.75rem;
+            height: 1px;
+            margin: 1.15rem auto 0;
+            background: linear-gradient(90deg, transparent, rgba(231, 228, 220, 0.5), transparent);
+        }
+
         #logs {
             width: min(38rem, calc(100% - 2.75rem));
             margin: 3.2rem auto 0;
@@ -204,6 +257,11 @@
                 margin-top: 2.4rem;
             }
 
+            .magi-nation {
+                letter-spacing: 0.28em;
+                text-indent: 0.28em;
+            }
+
             .folio p {
                 font-size: 1.16rem;
             }
@@ -249,6 +307,41 @@
         </header>
         <section class="hero">
             <h1 id="metalogs" data-i18n="diy.title">Khaeos Metalogs</h1>
+            <div class="magi">
+                <p class="magi-nation"><span class="bang">!</span>MAGI NATION</p>
+                <p class="magi-unity">(Unity of The Hybrids)</p>
+                <svg class="alien-script" viewBox="0 0 468 44" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="magi-oil" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#d7c6ff"/>
+                            <stop offset="46%" stop-color="#8fd9d4"/>
+                            <stop offset="100%" stop-color="#e7b07a"/>
+                        </linearGradient>
+                    </defs>
+                    <g fill="none" stroke="#e4e0d6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="url(#magi-oil)" d="M28 6 L31.2 18.5 L44 22 L31.2 25.5 L28 38 L24.8 25.5 L12 22 L24.8 18.5 Z"/>
+                        <path d="M86 8 V32 Q86 38 76 36"/>
+                        <path d="M86 16 H72 Q62 16 64 26"/>
+                        <path d="M112 10 H136"/>
+                        <path d="M116 10 Q106 23 120 35 H132 Q142 22 130 10"/>
+                        <path d="M176 9 V35"/>
+                        <path d="M160 16 Q176 4 192 16"/>
+                        <path d="M164 33 Q176 24 188 33"/>
+                        <path d="M230 8 L246 22 L230 36 L214 22 Z"/>
+                        <path stroke="url(#magi-oil)" d="M230 15 L237 22 L230 29 L223 22 Z"/>
+                        <path d="M274 34 V12 Q274 6 288 12 V34"/>
+                        <path d="M288 12 Q302 6 302 18 V34"/>
+                        <path d="M274 24 H302"/>
+                        <path d="M338 12 Q322 22 338 34"/>
+                        <path d="M334 14 Q324 22 334 32"/>
+                        <circle cx="348" cy="22" r="1.7" fill="#e4e0d6" stroke="none"/>
+                        <path d="M376 34 L390 8 L404 34"/>
+                        <path d="M382 23 H398"/>
+                        <path stroke="url(#magi-oil)" d="M444 9 V35 M430 22 H458 M434 13 L454 31 M454 13 L434 31"/>
+                    </g>
+                </svg>
+                <div class="magi-rule" aria-hidden="true"></div>
+            </div>
         </section>
 
         <section id="logs">
