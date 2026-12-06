@@ -1386,7 +1386,18 @@
       "p16": "And then I woke.",
       "signature": "— Excerpt from \"Khaeos Diary\"; Marshal Kouhia, Jorgos Petrovsky, Brain-state-explorer, herald of the Fold's fourth chamber, call sign SYKE-0, Entry 4.0 Γ-IMAGINATIO, Section VII-Λ"
     },
-    "description": "Khaeos Metalogs: five entries, read in sequence.",
+    "entry5": {
+      "kicker": "LOG ENTRY: 5 ///",
+      "p1": "If a being can have time to complain about everything, you also have time to make a change in your affairs.",
+      "p2": "If you constantly search your surroundings, yourself, and others only for faults, you can never experience the true beauty of the universe.",
+      "p3": "Stop searching for yourself. How can you search for something that is already within you? Open your eyes and begin creating your life; you grow into it, and you become like your thoughts.",
+      "p4": "The truth is found inside you; in antiquity it was written inside the DNA double helix.",
+      "p5": "When young, one plays house; when older, one plays society.",
+      "p6": "\"Living as a human is not as serious as the fear-bowing marionette environment makes it appear.\"",
+      "p7": "-Riku",
+      "signature": "— Richard Multimieli, 2011"
+    },
+    "description": "Khaeos Metalogs: six entries, read in sequence.",
     "alt": {
       "emblem": "Khaeos",
       "metalogs": "Khaeos Metalogs"

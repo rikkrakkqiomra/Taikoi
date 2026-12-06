@@ -1386,7 +1386,18 @@
       "p16": "Ja sitten heräsin.",
       "signature": "— Ote teoksesta \"Khaeoksen päiväkirja\"; Marsalkka Kouhia, Jorgos Petrovsky, Brain-state-explorer, Poimun neljännen kammion airut, kutsumerkki SYKE-0, merkintä 4.0 Γ-IMAGINATIO, Sektio VII-Λ"
     },
-    "description": "Khaeos Metalogs: viisi merkintää peräkkäin.",
+    "entry5": {
+      "kicker": "LOKIMERKINTÄ: 5 ///",
+      "p1": "Jos eliöllä voi olla aikaa valittaa kaikesta, on sinulla myös aikaa tehdä asioillesi muutos.",
+      "p2": "Jos jatkuvasti etsit ympäristöstäsi, itsestäsi ja muista vain virheitä, et voi koskaan kokea maailmankaikkeuden todellista kauneutta.",
+      "p3": "Lopeta itsesi etsiminen. Miten voit etsiä jotain joka on jo valmiiksi itsessäsi ? Avaa silmäsi ja aloita elämäsi luominen, kasvat siihen ja sinusta tulee ajatustesi kaltainen",
+      "p4": "Totuus löytyy sisältäsi, se on muinaisuudessa kirjoitettu DNA kaksoiskierteen sisälle",
+      "p5": "nuorena leikitään kotia, vanhempana leikitään yhteiskuntaa.",
+      "p6": "\"Ihmisenä eläminen ei ole niin vakavaa, miltä pelkoja kumartava marionettiympäristö saa sen näyttämään.\"",
+      "p7": "-Riku",
+      "signature": "— Richard Multimieli, 2011"
+    },
+    "description": "Khaeos Metalogs: kuusi merkintää peräkkäin.",
     "alt": {
       "emblem": "Khaeos",
       "metalogs": "Khaeos Metalogs"
