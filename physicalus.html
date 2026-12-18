@@ -487,7 +487,7 @@
         </header>
         <section class="bay bay--left" id="view-hand">
             <figure class="plate plate--hero">
-                <img src="art/physicalus/01-hundred.jpg" alt="Sadankerroksinen damaskusriipus, kämmenellä" data-i18n-attr="alt:physicalus.hundred.alt" width="984" height="1024" decoding="async">
+                <img src="art/physicalus/01-hundred.jpg" alt="Sadankerroksinen damaskusriipus, kämmenellä" data-i18n-attr="alt:physicalus.hundred.alt" decoding="async">
                 <span class="sight" aria-hidden="true"></span>
             </figure>
             <article class="slip" id="hundred">
@@ -502,7 +502,7 @@
         <section class="bay bay--follow bay--right" id="view-bench">
             <div class="cluster">
                 <figure class="plate">
-                    <img src="art/physicalus/02-pair.jpg" alt="Sama damaskusriipus, laskettuna" data-i18n-attr="alt:physicalus.bench.alt" width="768" height="1024" loading="lazy" decoding="async">
+                    <img src="art/physicalus/02-pair.jpg" alt="Sama damaskusriipus, laskettuna" data-i18n-attr="alt:physicalus.bench.alt" loading="lazy" decoding="async">
                     <span class="sight" aria-hidden="true"></span>
                 </figure>
                 <a class="thread" href="#view-hand"><i aria-hidden="true"></i><span data-i18n="physicalus.hundred.title">Sata</span></a>
@@ -511,7 +511,7 @@
         <section class="bay bay--follow bay--left" id="view-ridge">
             <div class="cluster">
                 <figure class="plate">
-                    <img src="art/physicalus/03-ridge.jpg" alt="Sama damaskusriipus, käännettynä" data-i18n-attr="alt:physicalus.ridge.alt" width="768" height="1024" loading="lazy" decoding="async">
+                    <img src="art/physicalus/03-ridge.jpg" alt="Sama damaskusriipus, käännettynä" data-i18n-attr="alt:physicalus.ridge.alt" loading="lazy" decoding="async">
                     <span class="sight" aria-hidden="true"></span>
                 </figure>
                 <a class="thread" href="#view-hand"><i aria-hidden="true"></i><span data-i18n="physicalus.hundred.title">Sata</span></a>
@@ -591,12 +591,11 @@
         camera.fov = 92;
         camera.updateProjectionMatrix();
 
-        const isMobileGpu = isMobile();
         let renderer;
         try {
-            renderer = new THREE.WebGLRenderer({ antialias: !isMobileGpu, alpha: false });
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
             renderer.setSize(window.innerWidth, window.innerHeight);
-            renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobileGpu ? 1.25 : 2));
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
             renderer.setClearColor(0x000000, 1);
             container.appendChild(renderer.domElement);
         } catch (err) {
@@ -746,14 +745,22 @@
             }
             pointsGeom.attributes.position.needsUpdate = true;
             pointsGeom.attributes.color.needsUpdate = true;
-            pointMesh.rotation.set(0, 0, 0);
-            pointMesh.position.set(0, 0, 0);
             pointMesh.visible = true;
         }
 
         function driftPoints(dt, rush) {
-            pointMesh.rotation.z += 0.00016 * dt;
-            pointMesh.rotation.y += 0.00005 * dt * (rush / 0.42);
+            for (let i = 0; i < STAR_COUNT; i++) {
+                let z = starZ[i] + rush * dt;
+                if (z > 8) {
+                    placeStar(i, -TUNNEL_DEPTH - Math.random() * 80);
+                    z = starZ[i];
+                }
+                starZ[i] = z;
+                pointPositions[i * 3] = starXY[i * 2];
+                pointPositions[i * 3 + 1] = starXY[i * 2 + 1];
+                pointPositions[i * 3 + 2] = z;
+            }
+            pointsGeom.attributes.position.needsUpdate = true;
         }
 
         function exitAnimation() {
@@ -785,8 +792,6 @@
             hall.scrollTop = 0;
             camera.fov = 92;
             camera.updateProjectionMatrix();
-            pointMesh.rotation.set(0, 0, 0);
-            pointMesh.position.set(0, 0, 0);
             pointMesh.visible = false;
             streakMesh.visible = true;
             pointsMat.opacity = 0;
@@ -862,22 +867,11 @@
             }
         });
 
-        let resizeTick = 0;
-        let appliedPixelRatio = renderer.getPixelRatio();
         window.addEventListener('resize', () => {
-            if (resizeTick) return;
-            resizeTick = requestAnimationFrame(() => {
-                resizeTick = 0;
-                camera.aspect = window.innerWidth / window.innerHeight;
-                camera.updateProjectionMatrix();
-                const nextRatio = Math.min(window.devicePixelRatio, window.matchMedia('(max-width: 768px)').matches ? 1.25 : 2);
-                if (nextRatio !== appliedPixelRatio) {
-                    appliedPixelRatio = nextRatio;
-                    renderer.setPixelRatio(nextRatio);
-                }
-                renderer.setSize(window.innerWidth, window.innerHeight);
-                scrollHallToFocus();
-            });
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            scrollHallToFocus();
         });
     </script>
 </body>

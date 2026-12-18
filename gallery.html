@@ -307,10 +307,6 @@
             display: none;
         }
 
-        .hanging.is-away {
-            animation-play-state: paused;
-        }
-
         .hanging img {
             display: block;
             width: auto;
@@ -781,12 +777,6 @@
         @keyframes hangFade {
             from { opacity: 0; }
             to { opacity: 1; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .hanging {
-                animation: none;
-            }
         }
 
         @media (max-width: 768px) {
@@ -1720,14 +1710,6 @@
         }
         const hangings = Array.from(hall.querySelectorAll('.hanging'));
         const bays = Array.from(hall.querySelectorAll('.bay'));
-        if ('IntersectionObserver' in window) {
-            const hangObs = new IntersectionObserver((entries) => {
-                for (let i = 0; i < entries.length; i++) {
-                    entries[i].target.classList.toggle('is-away', !entries[i].isIntersecting);
-                }
-            }, { rootMargin: '12% 0px', threshold: 0 });
-            hangings.forEach((el) => hangObs.observe(el));
-        }
 
         function isMobile() {
             return window.matchMedia('(max-width: 768px)').matches;
@@ -1851,12 +1833,11 @@
         camera.fov = 92;
         camera.updateProjectionMatrix();
 
-        const isMobileGpu = isMobile();
         let renderer;
         try {
-            renderer = new THREE.WebGLRenderer({ antialias: !isMobileGpu, alpha: false });
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
             renderer.setSize(window.innerWidth, window.innerHeight);
-            renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobileGpu ? 1.25 : 2));
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
             renderer.setClearColor(0x000000, 1);
             container.appendChild(renderer.domElement);
         } catch (err) {
@@ -2076,15 +2057,11 @@
         let exiting = false;
         const baseFov = 70;
         const voidBay = hall.querySelector('.hanging--void')?.closest('.bay');
-        let voidVisible = false;
-        if (voidBay && 'IntersectionObserver' in window) {
-            const voidObs = new IntersectionObserver((entries) => {
-                const entry = entries[0];
-                voidVisible = !!(entry && entry.isIntersecting && entry.intersectionRatio >= 0.18);
-            }, { threshold: [0, 0.18, 0.5, 1] });
-            voidObs.observe(voidBay);
-        } else if (voidBay) {
-            voidVisible = true;
+        function isVoidOnScreen() {
+            if (!voidBay) return false;
+            const r = voidBay.getBoundingClientRect();
+            const visible = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0);
+            return visible > 140 && visible > r.height * 0.18;
         }
 
         function writeStreaks(stretch, rush, dt) {
@@ -2119,14 +2096,22 @@
             }
             pointsGeom.attributes.position.needsUpdate = true;
             pointsGeom.attributes.color.needsUpdate = true;
-            pointMesh.rotation.set(0, 0, 0);
-            pointMesh.position.set(0, 0, 0);
             pointMesh.visible = true;
         }
 
         function driftPoints(dt, rush) {
-            pointMesh.rotation.z += 0.00016 * dt;
-            pointMesh.rotation.y += 0.00005 * dt * (rush / 0.42);
+            for (let i = 0; i < STAR_COUNT; i++) {
+                let z = starZ[i] + rush * dt;
+                if (z > 8) {
+                    placeStar(i, -TUNNEL_DEPTH - Math.random() * 80);
+                    z = starZ[i];
+                }
+                starZ[i] = z;
+                pointPositions[i * 3] = starXY[i * 2];
+                pointPositions[i * 3 + 1] = starXY[i * 2 + 1];
+                pointPositions[i * 3 + 2] = z;
+            }
+            pointsGeom.attributes.position.needsUpdate = true;
         }
 
         function exitAnimation() {
@@ -2163,8 +2148,6 @@
             hallUserMoved = false;
             camera.fov = 92;
             camera.updateProjectionMatrix();
-            pointMesh.rotation.set(0, 0, 0);
-            pointMesh.position.set(0, 0, 0);
             pointMesh.visible = false;
             streakMesh.visible = true;
             voidMesh.visible = false;
@@ -2212,7 +2195,7 @@
                 pointMesh.visible = true;
                 driftPoints(dt, 0.42);
                 try {
-                    writeVoidStreaks(voidVisible, dt);
+                    writeVoidStreaks(isVoidOnScreen(), dt);
                 } catch (err) {
                     voidMesh.visible = false;
                 }
@@ -2246,21 +2229,10 @@
             }
         });
 
-        let resizeTick = 0;
-        let appliedPixelRatio = renderer.getPixelRatio();
         window.addEventListener('resize', () => {
-            if (resizeTick) return;
-            resizeTick = requestAnimationFrame(() => {
-                resizeTick = 0;
-                camera.aspect = window.innerWidth / window.innerHeight;
-                camera.updateProjectionMatrix();
-                const nextRatio = Math.min(window.devicePixelRatio, window.matchMedia('(max-width: 768px)').matches ? 1.25 : 2);
-                if (nextRatio !== appliedPixelRatio) {
-                    appliedPixelRatio = nextRatio;
-                    renderer.setPixelRatio(nextRatio);
-                }
-                renderer.setSize(window.innerWidth, window.innerHeight);
-            });
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
         });
     </script>
 </body>

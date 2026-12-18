@@ -306,7 +306,7 @@
 
     <main id="hall">
         <header>
-            <img src="AiiAold.8dde82cb.jpg" alt="Aivoinkon logo" data-i18n-attr="alt:common.logoAlt" width="120" height="120" fetchpriority="high" decoding="async">
+            <img src="AiiAold.8dde82cb.jpg" alt="Aivoinkon logo" data-i18n-attr="alt:common.logoAlt" width="120" height="120" decoding="async">
         </header>
         <section class="hero">
             <h1 id="metalogs" data-i18n="diy.title">Khaeos Metalogs</h1>
@@ -422,12 +422,11 @@
         const camera = new THREE.PerspectiveCamera(BASE_FOV, window.innerWidth / window.innerHeight, 0.1, 400);
         camera.position.set(0, 0, 0);
 
-        const isMobile = window.matchMedia('(max-width: 768px)').matches;
         let renderer;
         try {
-            renderer = new THREE.WebGLRenderer({ antialias: !isMobile, alpha: false });
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
             renderer.setSize(window.innerWidth, window.innerHeight);
-            renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.25 : 2));
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
             renderer.setClearColor(0x090a0c, 1);
             renderer.outputColorSpace = THREE.SRGBColorSpace;
             container.appendChild(renderer.domElement);
@@ -699,21 +698,10 @@
             }
         });
 
-        let resizeTick = 0;
-        let appliedPixelRatio = renderer.getPixelRatio();
         window.addEventListener('resize', () => {
-            if (resizeTick) return;
-            resizeTick = requestAnimationFrame(() => {
-                resizeTick = 0;
-                camera.aspect = window.innerWidth / window.innerHeight;
-                camera.updateProjectionMatrix();
-                const nextRatio = Math.min(window.devicePixelRatio, window.matchMedia('(max-width: 768px)').matches ? 1.25 : 2);
-                if (nextRatio !== appliedPixelRatio) {
-                    appliedPixelRatio = nextRatio;
-                    renderer.setPixelRatio(nextRatio);
-                }
-                renderer.setSize(window.innerWidth, window.innerHeight);
-            });
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
         });
     </script>
 </body>

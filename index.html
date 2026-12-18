@@ -228,16 +228,14 @@
       position: absolute;
       bottom: 0;
       left: 0;
-      width: 100%;
+      width: 0;
       height: 2px;
       background: var(--accent-color);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.3s;
+      transition: width 0.3s;
     }
 
     nav a:hover::after {
-      transform: scaleX(1);
+      width: 100%;
     }
 
     /* Animations */
@@ -486,12 +484,6 @@
         display: inline;
       }
 
-      .glass {
-        backdrop-filter: none;
-        -webkit-backdrop-filter: none;
-        background: rgba(0, 0, 0, 0.78);
-      }
-
       /* Ensure tooltip doesn't cause overflow */
       #tooltip {
         max-width: 200px;
@@ -550,7 +542,7 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      transition: opacity 0.45s ease;
+      transition: opacity 1s ease;
     }
 
     .loader {
@@ -571,8 +563,6 @@
     /* Tooltip */
     #tooltip {
       position: absolute;
-      left: 0;
-      top: 0;
       display: none;
       pointer-events: none;
       z-index: 20;
@@ -1214,7 +1204,7 @@
           <line x1="108" y1="60" x2="115" y2="60"/>
         </g>
       </svg>
-      <img class="emblem" src="art/khaeos/khaeos-emblem.png" alt="" width="999" height="1004" loading="lazy" decoding="async" draggable="false">
+      <img class="emblem" src="art/khaeos/khaeos-emblem.png" alt="" width="999" height="1004" decoding="async" draggable="false">
     </div>
 
     <button type="button" id="seal-right" class="aperture aperture--fragment" data-i18n-attr="aria-label:index.fragmentLabel" aria-label="Fragmenta Apocrypha — avoin rata, kuusi keskeneräistä foliota">
@@ -1396,12 +1386,11 @@
       speedScale: 0.5,
     };
     const FRAME_MS = 1000 / 60;
-    const isMobileGpu = window.matchMedia('(max-width: 768px)').matches;
 
     // --- Texture Generation ---
     function createPlanetTexture(type, colors) {
-      const width = isMobileGpu ? 512 : 1024;
-      const height = isMobileGpu ? 256 : 512;
+      const width = 1024;
+      const height = 512;
       const canvas = document.createElement('canvas');
       canvas.width = width;
       canvas.height = height;
@@ -1441,7 +1430,7 @@
         ctx.fillRect(0, 0, width, height);
 
         // Noise
-        for (let i = 0; i < (isMobileGpu ? 1500 : 5000); i++) {
+        for (let i = 0; i < 5000; i++) {
           const x = Math.random() * width;
           const y = Math.random() * height;
           const size = Math.random() * 2 + 1;
@@ -1459,7 +1448,7 @@
 
         // Land
         ctx.fillStyle = colors[1]; // Land
-        for (let i = 0; i < (isMobileGpu ? 200 : 400); i++) {
+        for (let i = 0; i < 400; i++) {
           const x = Math.random() * width;
           const y = Math.random() * height;
           const size = Math.random() * 40 + 10;
@@ -1471,7 +1460,7 @@
         // Clouds
         ctx.fillStyle = '#ffffff';
         ctx.globalAlpha = 0.4;
-        for (let i = 0; i < (isMobileGpu ? 300 : 600); i++) {
+        for (let i = 0; i < 600; i++) {
           const x = Math.random() * width;
           const y = Math.random() * height;
           const size = Math.random() * 30 + 5;
@@ -1581,10 +1570,10 @@
 
     let renderer;
     try {
-      renderer = new THREE.WebGLRenderer({ antialias: !isMobileGpu, alpha: false });
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
       renderer.setClearColor(0x000000, 1);
       renderer.setSize(window.innerWidth, window.innerHeight);
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobileGpu ? 1.25 : 2));
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
       container.appendChild(renderer.domElement);
     } catch (err) {
       console.warn('WebGL unavailable', err);
@@ -1621,10 +1610,6 @@
     controls.enablePan = false;
     controls.target.set(0, 0, 0);
     controls.update();
-    let hoverDirty = true;
-    controls.addEventListener('change', () => {
-      hoverDirty = true;
-    });
     const homeCamPos = camera.position.clone();
     const homeCamQuat = camera.quaternion.clone();
 
@@ -1794,7 +1779,7 @@
       orbitLine.rotation.x = Math.PI / 2;
       scene.add(orbitLine);
 
-      const planetGeometry = new THREE.SphereGeometry(data.radius, isMobileGpu ? 32 : 64, isMobileGpu ? 32 : 64);
+      const planetGeometry = new THREE.SphereGeometry(data.radius, 64, 64);
       const texture = createPlanetTexture(data.type, data.colors);
       const planetMaterial = new THREE.MeshStandardMaterial({
         map: texture,
@@ -1907,11 +1892,6 @@
       return { x: cx * 2 - 1, y: -(cy * 2 - 1) };
     }
 
-    let cachedLensWells = [null, null];
-    function refreshLensWells() {
-      cachedLensWells = [lensNdc(lensLeftEl), lensNdc(lensRightEl)];
-    }
-
     function bendTowardWells(x, y, z, wells, gain) {
       if (!wells || z > -4) return { x: x, y: y };
       const dist = -z;
@@ -2003,7 +1983,6 @@
       choiceEl.classList.add('is-open');
       choiceEl.setAttribute('aria-hidden', 'false');
       dimWarpChrome();
-      refreshLensWells();
     }
 
     function hideChoice() {
@@ -2222,18 +2201,14 @@
         const progress = Math.min(elapsed / CHOOSE_MS, 1);
         setLimenField(progress, time);
         const rumble = reduceMotion.matches ? 0 : Math.sin(time * 0.012) * (0.6 + progress * 2.2);
-        if (!cachedLensWells[0] || !cachedLensWells[1]) refreshLensWells();
         writeWarpStreaks(dt, 26 + progress * 16, 16 + progress * 18, rumble, {
-          wells: cachedLensWells,
+          wells: [lensNdc(lensLeftEl), lensNdc(lensRightEl)],
           gain: 0.016 + progress * 0.034
         });
         warpState.warpMat.opacity = 0.7;
         scene.fog.density = baseFogDensity + 0.06;
-        const chooseFov = baseFov + 52;
-        if (camera.fov !== chooseFov) {
-          camera.fov = chooseFov;
-          camera.updateProjectionMatrix();
-        }
+        camera.fov = baseFov + 52;
+        camera.updateProjectionMatrix();
         if (warpState.flash) {
           const g = parseFloat(choiceEl && choiceEl.style.getPropertyValue('--glitch') || '0');
           warpState.flash.style.opacity = String(0.34 + g * 0.18);
@@ -2337,7 +2312,6 @@
         flash.classList.remove('is-gallery', 'is-astroteles');
       }
       hideChoice();
-      hoverDirty = true;
       document.documentElement.classList.remove('is-warping');
       if (warpState) {
         disposeWarp(warpState);
@@ -2496,11 +2470,10 @@
       window.addEventListener('mousemove', (event) => {
         mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
         mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
-        hoverDirty = true;
         if (Math.hypot(event.clientX - pointerStartX, event.clientY - pointerStartY) > 6) {
           pointerMoved = true;
         }
-      }, { passive: true });
+      });
 
       window.addEventListener('click', (event) => {
         if (pointerMoved || isTransitioning) return;
@@ -2537,16 +2510,6 @@
       }, { passive: true });
     }
 
-    let loaderReleased = false;
-    function fadeLoaderAfterFirstFrame() {
-      const loader = document.getElementById('loading');
-      if (!loader) return;
-      loader.style.opacity = '0';
-      setTimeout(() => {
-        if (loader.parentNode) loader.remove();
-      }, 450);
-    }
-
     // --- Animation Loop ---
     function animate(time) {
       const deltaMs = lastFrameTime ? time - lastFrameTime : FRAME_MS;
@@ -2571,8 +2534,7 @@
       }
 
       // Raycasting for Hover (Desktop): cursor only
-      if (!isMobile && !isTransitioning && hoverDirty) {
-        hoverDirty = false;
+      if (!isMobile && !isTransitioning) {
         raycaster.setFromCamera(mouse, camera);
         let cursor = 'default';
         const hoverHits = raycaster.intersectObjects(touchRaycastTargets, true);
@@ -2602,7 +2564,8 @@
         if (x !== lastTooltipX || y !== lastTooltipY) {
           lastTooltipX = x;
           lastTooltipY = y;
-          tooltip.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+          tooltip.style.left = `${x}px`;
+          tooltip.style.top = `${y}px`;
         }
       } else {
         setTooltipVisible(false);
@@ -2610,28 +2573,12 @@
       }
 
       renderer.render(scene, camera);
-      if (!loaderReleased) {
-        loaderReleased = true;
-        requestAnimationFrame(fadeLoaderAfterFirstFrame);
-      }
     }
 
-    let resizeTick = 0;
-    let appliedPixelRatio = renderer.getPixelRatio();
     window.addEventListener('resize', () => {
-      if (resizeTick) return;
-      resizeTick = requestAnimationFrame(() => {
-        resizeTick = 0;
-        camera.aspect = window.innerWidth / window.innerHeight;
-        camera.updateProjectionMatrix();
-        const nextRatio = Math.min(window.devicePixelRatio, window.matchMedia('(max-width: 768px)').matches ? 1.25 : 2);
-        if (nextRatio !== appliedPixelRatio) {
-          appliedPixelRatio = nextRatio;
-          renderer.setPixelRatio(nextRatio);
-        }
-        renderer.setSize(window.innerWidth, window.innerHeight);
-        refreshLensWells();
-      });
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
     });
 
     entryAnimation();
@@ -2645,6 +2592,15 @@
         startLoop(animate);
       }
     });
+
+    setTimeout(() => {
+      const loader = document.getElementById('loading');
+      if (!loader) return;
+      loader.style.opacity = '0';
+      setTimeout(() => {
+        if (loader.parentNode) loader.remove();
+      }, 1000);
+    }, 1000);
 
   </script>
 </body>
