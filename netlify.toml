@@ -41,7 +41,7 @@
 [[headers]]
   for = "/art/*"
   [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
 
 [[redirects]]
   from = "/brain"
